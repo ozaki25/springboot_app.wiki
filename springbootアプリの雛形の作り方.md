@@ -45,6 +45,7 @@ spring.datasource.password=
 
 * `src/main/resources/templates/`に`index.html`を作成する
 ````html
+<!DOCTYPE HTML>
 <meta charset="utf-8" />
 <title>hello world</title>
 <h1>Hello World!</h1>
