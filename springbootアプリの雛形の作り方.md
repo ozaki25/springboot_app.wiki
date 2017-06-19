@@ -1,5 +1,3 @@
-# springbootアプリの雛形の作り方
-
 ## Spring Initializr
 
 * https://start.spring.io/
@@ -19,3 +17,10 @@
 * generate projectを押すとzipでダウンロードできる
 
 ![spring_initializr](https://user-images.githubusercontent.com/10087419/27265804-bcef12ec-54d5-11e7-8d5b-4ef4fbbc14f1.png)
+
+## Eclipseにimport
+
+* ダウンロードしたzipを任意のworkspaceに展開する
+* Eclipseでimportする
+  * 「ファイル」 -> 「インポート」 -> 「gradle - Existing Gradle Project」 -> ダウンロードしたフォルダを選択 -> 「完了」
+
